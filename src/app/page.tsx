@@ -9,7 +9,7 @@ export default function Home() {
       </span>
 
       <h1 className="max-w-2xl text-center text-4xl font-semibold tracking-tight text-black dark:text-zinc-50 sm:text-5xl">
-        Deployed from GitHub to Vercel
+        Deployed from GitHub to Vercel V2
       </h1>
 
       <p className="max-w-md text-center text-lg leading-8 text-zinc-600 dark:text-zinc-400">
